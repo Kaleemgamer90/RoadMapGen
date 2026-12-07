@@ -238,8 +238,3 @@ if generate_button:
 
 st.divider()
 st.caption("**AI Learning Roadmap Generator** — Developed using Python, Groq API, and Streamlit.")
-        st.divider()
-        st.markdown(roadmap_text)
-
-st.divider()
-st.caption("**AI Learning Roadmap Generator** — Developed using Python, Groq API, and Streamlit.")
