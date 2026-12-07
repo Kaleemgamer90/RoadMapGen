@@ -214,7 +214,7 @@ with col4:
         step=0.5,
     )
 
-generate_button = st.button("Generate My Learning Roadmap", type="primary", use_container_width=True)
+generate_button = st.button("Generate My Learning Roadmap", type="primary", width="stretch")
 
 if generate_button:
     with st.spinner("Generating your personalized learning roadmap..."):
@@ -233,6 +233,11 @@ if generate_button:
         st.error(summary_text)
     else:
         st.markdown(summary_text)
+        st.divider()
+        st.markdown(roadmap_text)
+
+st.divider()
+st.caption("**AI Learning Roadmap Generator** — Developed using Python, Groq API, and Streamlit.")
         st.divider()
         st.markdown(roadmap_text)
 
